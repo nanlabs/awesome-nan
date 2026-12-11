@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/nanlabs/terraform-aws-modules,3,3
+/nanlabs/terraform-aws-modules/blob/main/CHANGELOG.md,2,2
+/nanlabs/terraform-aws-modules/blob/main/docs/USAGE.md,2,2
+/nanlabs/terraform-aws-modules/blob/main/examples/hub-and-spoke-networking-architecture/README.md,2,2
+/nanlabs/terraform-aws-modules/commits/main/examples/hub-and-spoke-networking-architecture/README.md,2,1
+/nanlabs/terraform-aws-modules/blob/main/LICENSE,1,1
+/nanlabs/terraform-aws-modules/blob/main/README.md,1,1
+/nanlabs/terraform-aws-modules/blob/main/docs/CONTRIBUTING_GUIDELINES.md,1,1
+/nanlabs/terraform-aws-modules/blob/main/docs/MODULES.md,1,1
+/nanlabs/terraform-aws-modules/blob/main/modules/aws-docdb/docs/MODULE.md,1,1
