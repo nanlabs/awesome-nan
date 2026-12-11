@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/nanlabs/aws-glue-etl-boilerplate,9,7
+/nanlabs/aws-glue-etl-boilerplate/blob/main/README.md,4,4
+/nanlabs/aws-glue-etl-boilerplate/blob/main/jobs/bronze/public_api_bronze_job.py,4,3
+/nanlabs/aws-glue-etl-boilerplate/blob/main/docs/IMPLEMENTATION_NOTES.md,3,3
+/nanlabs/aws-glue-etl-boilerplate/blob/main/jobs/gold/public_api_gold_job.py,3,2
+/nanlabs/aws-glue-etl-boilerplate/tree/main/jobs,3,2
+/nanlabs/aws-glue-etl-boilerplate/tree/main/jobs/bronze,3,2
+/nanlabs/aws-glue-etl-boilerplate/blob/main/jobs/raw/public_api_raw_job.py,2,2
+/nanlabs/aws-glue-etl-boilerplate/tree/main/.devcontainer,2,2
+/nanlabs/aws-glue-etl-boilerplate/pulls,2,1
