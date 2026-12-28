@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/nanlabs/terraform-aws-modules,4,4
+/nanlabs/terraform-aws-modules/blob/main/.github/CODE_OF_CONDUCT.md,1,1
+/nanlabs/terraform-aws-modules/blob/main/README.md,1,1
+/nanlabs/terraform-aws-modules/blob/main/docs/BEST_PRACTICES.md,1,1
+/nanlabs/terraform-aws-modules/blob/main/modules/aws-bastion/ami.tf,1,1
+/nanlabs/terraform-aws-modules/blob/main/modules/aws-bastion/ec2.tf,1,1
+/nanlabs/terraform-aws-modules/blob/main/modules/aws-bastion/sg.tf,1,1
+/nanlabs/terraform-aws-modules/blob/main/modules/aws-bastion/ssm.tf,1,1
+/nanlabs/terraform-aws-modules/blob/main/modules/aws-bastion/variables.tf,1,1
+/nanlabs/terraform-aws-modules/blob/main/modules/aws-cloudtrail/docs/MODULE.md,1,1
