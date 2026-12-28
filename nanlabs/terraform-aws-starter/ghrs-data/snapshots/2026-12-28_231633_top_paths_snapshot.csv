@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/nanlabs/terraform-aws-starter,9,6
+/nanlabs/terraform-aws-starter/blob/main/modules/vpc/README.md,5,5
+/nanlabs/terraform-aws-starter/pulls,4,4
+/nanlabs/terraform-aws-starter/issues/5,3,3
+/nanlabs/terraform-aws-starter/issues,3,2
+/nanlabs/terraform-aws-starter/blob/main/live/terraform-backend/README.md,2,2
+/nanlabs/terraform-aws-starter/blob/main/modules/iam-role/README.md,2,2
+/nanlabs/terraform-aws-starter/blob/main/modules/rds/README.md,2,2
+/nanlabs/terraform-aws-starter/blob/main/scripts/README.md,2,2
+/nanlabs/terraform-aws-starter/actions,1,1
